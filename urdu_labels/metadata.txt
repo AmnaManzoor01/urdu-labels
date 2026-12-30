@@ -1,0 +1,20 @@
+[general]
+name=Urdu Labels
+description=Add Urdu place names to your map, or to your own layer.
+about=Adds the Urdu names of cities, towns and villages in your map view, or in all of Pakistan, as a labelled layer. Names come from OpenStreetMap. It can also add an Urdu name column to a copy of your own layer, such as districts or tehsils, by matching its English names. You can type in any names that are missing, and the plugin remembers them. Made for maps of Pakistan. Needs an internet connection. Place names: (c) OpenStreetMap contributors, ODbL.
+version=0.3.0
+qgisMinimumVersion=3.34
+qgisMaximumVersion=4.99
+author=Amna Manzoor
+email=amnamanzoor9090@gmail.com
+homepage=https://github.com/AmnaManzoor01/urdu-labels
+repository=https://github.com/AmnaManzoor01/urdu-labels
+tracker=https://github.com/AmnaManzoor01/urdu-labels/issues
+tags=urdu,labels,pakistan,openstreetmap,place names,cartography
+category=Vector
+icon=icon.svg
+experimental=True
+deprecated=False
+changelog=0.3.0 New: Urdu names for your own layer. Suggests names that OpenStreetMap has but does not mark as Urdu. Big cities are labelled first.
+  0.2.0 New option: all of Pakistan. Towns and villages appear as you zoom in.
+  0.1.0 First version

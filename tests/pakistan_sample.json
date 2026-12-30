@@ -1,0 +1,1117 @@
+{
+"elements": [
+{
+"type": "node",
+"id": 1,
+"lat": 31.5656,
+"lon": 74.3142,
+"tags": {
+"name": "لاہور",
+"name:en": "Lahore",
+"name:ur": "لاہور",
+"place": "city",
+"population": "13004135"
+}
+},
+{
+"type": "node",
+"id": 2,
+"lat": 24.8547,
+"lon": 67.0208,
+"tags": {
+"name": "کراچی",
+"name:en": "Karachi",
+"name:ur": "کراچی",
+"place": "city",
+"population": "18868021"
+}
+},
+{
+"type": "node",
+"id": 3,
+"lat": 31.4221,
+"lon": 73.0923,
+"tags": {
+"name": "فیصل آباد",
+"name:en": "Faisalabad",
+"name:ur": "فیصل آباد",
+"place": "city",
+"population": "3691999"
+}
+},
+{
+"type": "node",
+"id": 4,
+"lat": 33.5914,
+"lon": 73.0535,
+"tags": {
+"name": "راولپنڈی",
+"name:en": "Rawalpindi",
+"name:ur": "راولپنڈی",
+"place": "city",
+"population": "3357612"
+}
+},
+{
+"type": "node",
+"id": 5,
+"lat": 33.6938,
+"lon": 73.0652,
+"tags": {
+"name": "اسلام آباد",
+"name:en": "Islamabad",
+"name:ur": "اسلام آباد",
+"place": "city",
+"population": "1108872",
+"capital": "yes"
+}
+},
+{
+"type": "node",
+"id": 6,
+"lat": 32.1617,
+"lon": 74.1883,
+"tags": {
+"name": "گوجرانوالہ",
+"name:en": "Gujranwala",
+"name:ur": "گوجرانوالہ",
+"place": "city",
+"population": "2668047"
+}
+},
+{
+"type": "node",
+"id": 7,
+"lat": 30.1979,
+"lon": 71.4725,
+"tags": {
+"name": "ملتان",
+"name:en": "Multan",
+"name:ur": "ملتان",
+"place": "city",
+"population": "2215381"
+}
+},
+{
+"type": "node",
+"id": 8,
+"lat": 25.3802,
+"lon": 68.375,
+"tags": {
+"name": "حیدر آباد",
+"name:en": "Hyderabad",
+"name:ur": "حیدر آباد",
+"place": "city",
+"population": "1921275"
+}
+},
+{
+"type": "node",
+"id": 9,
+"lat": 34.0123,
+"lon": 71.5787,
+"tags": {
+"name": "پشاور",
+"name:en": "Peshawar",
+"name:ur": "پشاور",
+"place": "city",
+"population": "1905975"
+}
+},
+{
+"type": "node",
+"id": 10,
+"lat": 30.1916,
+"lon": 67.0009,
+"tags": {
+"name": "کوئٹہ",
+"name:en": "Quetta",
+"name:ur": "کوئٹہ",
+"place": "city",
+"population": "1565546"
+}
+},
+{
+"type": "node",
+"id": 11,
+"lat": 32.4927,
+"lon": 74.5313,
+"tags": {
+"name": "سیالکوٹ",
+"name:en": "Sialkot",
+"name:ur": "سیالکوٹ",
+"place": "city",
+"population": "911817"
+}
+},
+{
+"type": "node",
+"id": 12,
+"lat": 32.0857,
+"lon": 72.6718,
+"tags": {
+"name": "سرگودھا",
+"name:en": "Sargodha",
+"name:ur": "سرگودھا",
+"place": "city",
+"population": "975886"
+}
+},
+{
+"type": "node",
+"id": 13,
+"lat": 29.3957,
+"lon": 71.6756,
+"tags": {
+"name": "بہاولپور",
+"name:en": "Bahawalpur",
+"name:ur": "بہاولپور",
+"place": "city",
+"population": "903795"
+}
+},
+{
+"type": "node",
+"id": 14,
+"lat": 27.7058,
+"lon": 68.8482,
+"tags": {
+"name": "سکھر",
+"name:en": "Sukkur",
+"name:ur": "سکھر",
+"place": "city",
+"population": "563851"
+}
+},
+{
+"type": "node",
+"id": 15,
+"lat": 31.3343,
+"lon": 73.4186,
+"tags": {
+"name": "جڑانوالہ",
+"name:en": "Jaranwala",
+"name:ur": "جڑانوالہ",
+"place": "city",
+"population": "150000"
+}
+},
+{
+"type": "node",
+"id": 16,
+"lat": 31.0214,
+"lon": 73.8522,
+"tags": {
+"name": "پتوکی",
+"name:en": "Pattoki",
+"name:ur": "پتوکی",
+"place": "city"
+}
+},
+{
+"type": "node",
+"id": 17,
+"lat": 32.2628,
+"lon": 75.1583,
+"tags": {
+"name": "شکرگڑھ",
+"name:en": "Shakargarh",
+"name:ur": "شکرگڑھ",
+"place": "city"
+}
+},
+{
+"type": "node",
+"id": 18,
+"lat": 32.3244,
+"lon": 74.3497,
+"tags": {
+"name": "ڈسکہ",
+"name:en": "Daska",
+"name:ur": "ڈسکہ",
+"place": "city"
+}
+},
+{
+"type": "node",
+"id": 19,
+"lat": 32.2656,
+"lon": 72.8993,
+"tags": {
+"name": "بھلوال",
+"name:en": "Bhalwal",
+"name:ur": "بھلوال",
+"place": "city"
+}
+},
+{
+"type": "node",
+"id": 20,
+"lat": 31.2682,
+"lon": 72.3181,
+"tags": {
+"name": "جھنگ",
+"name:en": "Jhang",
+"name:ur": "جھنگ",
+"place": "city",
+"population": "606533"
+}
+},
+{
+"type": "node",
+"id": 21,
+"lat": 33.9944,
+"lon": 72.9333,
+"tags": {
+"name": "ہری پور",
+"name:en": "Haripur",
+"name:ur": "ہری پور",
+"place": "city"
+}
+},
+{
+"type": "node",
+"id": 22,
+"lat": 32.929,
+"lon": 72.416,
+"tags": {
+"name": "تلہ گنگ",
+"name:en": "Talagang",
+"name:ur": "تلہ گنگ",
+"place": "city"
+}
+},
+{
+"type": "node",
+"id": 23,
+"lat": 30.7258,
+"lon": 72.6447,
+"tags": {
+"name": "کمالیہ",
+"name:en": "Kamalia",
+"name:ur": "کمالیہ",
+"place": "city"
+}
+},
+{
+"type": "node",
+"id": 24,
+"lat": 31.1187,
+"lon": 74.4507,
+"tags": {
+"name": "قصور",
+"name:en": "Kasur",
+"name:ur": "قصور",
+"place": "city",
+"population": "510875"
+}
+},
+{
+"type": "node",
+"id": 25,
+"lat": 31.1487,
+"lon": 72.6866,
+"tags": {
+"name": "گوجرہ",
+"name:en": "Gojra",
+"name:ur": "گوجرہ",
+"place": "city"
+}
+},
+{
+"type": "node",
+"id": 26,
+"lat": 31.72,
+"lon": 72.9789,
+"tags": {
+"name": "چنیوٹ",
+"name:en": "Chiniot",
+"name:ur": "چنیوٹ",
+"place": "city",
+"population": "318165"
+}
+},
+{
+"type": "node",
+"id": 27,
+"lat": 32.0709,
+"lon": 73.688,
+"tags": {
+"name": "حافظ آباد",
+"name:en": "Hafizabad",
+"name:ur": "حافظ آباد",
+"place": "city",
+"population": "318621"
+}
+},
+{
+"type": "node",
+"id": 28,
+"lat": 31.7131,
+"lon": 73.9783,
+"tags": {
+"name": "شیخوپورہ",
+"name:en": "Sheikhupura",
+"name:ur": "شیخوپورہ",
+"place": "city",
+"population": "591424"
+}
+},
+{
+"type": "node",
+"id": 29,
+"lat": 32.4427,
+"lon": 74.12,
+"tags": {
+"name": "وزیر آباد",
+"name:en": "Wazirabad",
+"name:ur": "وزیر آباد",
+"place": "city"
+}
+},
+{
+"type": "node",
+"id": 30,
+"lat": 32.5739,
+"lon": 74.0789,
+"tags": {
+"name": "گجرات",
+"name:en": "Gujrat",
+"name:ur": "گجرات",
+"place": "city",
+"population": "574240"
+}
+},
+{
+"type": "node",
+"id": 31,
+"lat": 32.9331,
+"lon": 73.7264,
+"tags": {
+"name": "جہلم",
+"name:en": "Jhelum",
+"name:ur": "جہلم",
+"place": "city",
+"population": "312426"
+}
+},
+{
+"type": "node",
+"id": 32,
+"lat": 33.907,
+"lon": 73.3943,
+"tags": {
+"name": "مری",
+"name:en": "Murree",
+"name:ur": "مری",
+"place": "city"
+}
+},
+{
+"type": "node",
+"id": 33,
+"lat": 33.766,
+"lon": 72.3609,
+"tags": {
+"name": "اٹک",
+"name:en": "Attock",
+"name:ur": "اٹک",
+"place": "city",
+"population": "176544"
+}
+},
+{
+"type": "node",
+"id": 34,
+"lat": 28.8126927,
+"lon": 70.5177963,
+"tags": {
+"name": "ظاہر پیر",
+"name:en": "Zahir Pir",
+"place": "city",
+"population": "48554"
+}
+},
+{
+"type": "node",
+"id": 35,
+"lat": 30.8091281,
+"lon": 73.4493301,
+"tags": {
+"name": "اوکاڑہ",
+"name:en": "Okara",
+"place": "city",
+"population": "357935"
+}
+},
+{
+"type": "node",
+"id": 36,
+"lat": 30.7393828,
+"lon": 73.8245631,
+"tags": {
+"name": "حجرہ شاہ مقیم",
+"name:en": "Hujra Shah Muqeem",
+"place": "city",
+"population": "76462"
+}
+},
+{
+"type": "node",
+"id": 37,
+"lat": 25.4245266,
+"lon": 68.5296162,
+"tags": {
+"name": "ٹنڈو جام",
+"name:en": "Tando Jam",
+"place": "city",
+"population": "78989"
+}
+},
+{
+"type": "node",
+"id": 38,
+"lat": 32.699529,
+"lon": 73.9576582,
+"tags": {
+"name": "لالہ موسیٰ",
+"name:en": "Lalamusa",
+"place": "city"
+}
+},
+{
+"type": "node",
+"id": 39,
+"lat": 31.7580001,
+"lon": 72.9060562,
+"tags": {
+"name": "ربوہ",
+"name:en": "Rabwah",
+"place": "city"
+}
+},
+{
+"type": "node",
+"id": 40,
+"lat": 26.2556332,
+"lon": 68.1918714,
+"tags": {
+"name": "حسين جام أنر",
+"name:en": "Hussain Jam Unar",
+"place": "city",
+"population": "5000"
+}
+},
+{
+"type": "node",
+"id": 41,
+"lat": 24.36,
+"lon": 67.75,
+"tags": {
+"name": "گهوڙاٻاري",
+"name:en": "Ghorabari",
+"place": "town"
+}
+},
+{
+"type": "relation",
+"id": 42,
+"center": {
+"lat": 26.4666,
+"lon": 65.174
+},
+"tags": {
+"boundary": "administrative",
+"admin_level": "6",
+"name": "ضلع آواران",
+"name:en": "Awaran District",
+"name:ur": "ضلع آواران"
+}
+},
+{
+"type": "relation",
+"id": 43,
+"center": {
+"lat": 28.8875,
+"lon": 63.1708
+},
+"tags": {
+"boundary": "administrative",
+"admin_level": "6",
+"name": "ضلع چاغی",
+"name:en": "Chagai District",
+"name:ur": "ضلع چاغی"
+}
+},
+{
+"type": "relation",
+"id": 44,
+"center": {
+"lat": 25.2776,
+"lon": 63.4648
+},
+"tags": {
+"boundary": "administrative",
+"admin_level": "6",
+"name": "ضلع گوادر",
+"name:en": "Gwadar District",
+"name:ur": "ضلع گوادر"
+}
+},
+{
+"type": "relation",
+"id": 45,
+"center": {
+"lat": 27.3619,
+"lon": 66.5737
+},
+"tags": {
+"boundary": "administrative",
+"admin_level": "6",
+"name": "ضلع خضدار",
+"name:en": "Khuzdar District",
+"name:ur": "ضلع خضدار"
+}
+},
+{
+"type": "relation",
+"id": 46,
+"center": {
+"lat": 24.7638,
+"lon": 68.828
+},
+"tags": {
+"boundary": "administrative",
+"admin_level": "6",
+"name": "ضلع بدین",
+"name:en": "Badin District",
+"name:ur": "ضلع بدین"
+}
+},
+{
+"type": "relation",
+"id": 47,
+"center": {
+"lat": 33.4742,
+"lon": 73.1356
+},
+"tags": {
+"boundary": "administrative",
+"admin_level": "6",
+"name": "ضلع راولپنڈی",
+"name:en": "Rawalpindi District",
+"name:ur": "ضلع راولپنڈی"
+}
+},
+{
+"type": "relation",
+"id": 48,
+"center": {
+"lat": 33.2033,
+"lon": 73.7595
+},
+"tags": {
+"boundary": "administrative",
+"admin_level": "6",
+"name": "ضلع میرپور",
+"name:en": "Mirpur District",
+"name:ur": "ضلع میرپور"
+}
+},
+{
+"type": "relation",
+"id": 49,
+"center": {
+"lat": 34.3177,
+"lon": 73.5689
+},
+"tags": {
+"boundary": "administrative",
+"admin_level": "6",
+"name": "ضلع مظفر آباد",
+"name:en": "Muzaffarabad District",
+"name:ur": "ضلع مظفر آباد"
+}
+},
+{
+"type": "relation",
+"id": 50,
+"center": {
+"lat": 30.455,
+"lon": 70.3893
+},
+"tags": {
+"boundary": "administrative",
+"admin_level": "6",
+"name": "ضلع ڈيره غازى خان",
+"name:en": "Dera Ghazi Khan District",
+"name:ur": "ضلع ڈيره غازى خان"
+}
+},
+{
+"type": "relation",
+"id": 51,
+"center": {
+"lat": 28.4877,
+"lon": 70.2872
+},
+"tags": {
+"boundary": "administrative",
+"admin_level": "6",
+"name": "ضلع رحیم یار خان",
+"name:en": "Rahim Yar Khan District",
+"name:ur": "ضلع رحیم یار خان"
+}
+},
+{
+"type": "relation",
+"id": 52,
+"center": {
+"lat": 28.8273,
+"lon": 71.8338
+},
+"tags": {
+"boundary": "administrative",
+"admin_level": "6",
+"name": "ضلع بہاولپور",
+"name:en": "Bahawalpur District",
+"name:ur": "ضلع بہاولپور"
+}
+},
+{
+"type": "relation",
+"id": 53,
+"center": {
+"lat": 29.5801,
+"lon": 73.1172
+},
+"tags": {
+"boundary": "administrative",
+"admin_level": "6",
+"name": "ضلع بہاولنگر",
+"name:en": "Bahawalnagar District",
+"name:ur": "ضلع بہاولنگر"
+}
+},
+{
+"type": "relation",
+"id": 54,
+"center": {
+"lat": 29.9346,
+"lon": 71.4201
+},
+"tags": {
+"boundary": "administrative",
+"admin_level": "6",
+"name": "ضلع ملتان",
+"name:en": "Multan District",
+"name:ur": "ضلع ملتان"
+}
+},
+{
+"type": "relation",
+"id": 55,
+"center": {
+"lat": 30.9848,
+"lon": 71.2977
+},
+"tags": {
+"boundary": "administrative",
+"admin_level": "6",
+"name": "ضلع لیہ",
+"name:en": "Layyah District",
+"name:ur": "ضلع لیہ"
+}
+},
+{
+"type": "relation",
+"id": 56,
+"center": {
+"lat": 29.8174,
+"lon": 71.1321
+},
+"tags": {
+"boundary": "administrative",
+"admin_level": "6",
+"name": "ضلع مظفر گڑھ",
+"name:en": "Muzaffargarh District",
+"name:ur": "ضلع مظفر گڑھ"
+}
+},
+{
+"type": "relation",
+"id": 57,
+"center": {
+"lat": 30.9295,
+"lon": 72.4987
+},
+"tags": {
+"boundary": "administrative",
+"admin_level": "6",
+"name": "ضلع ٹوبہ ٹیک سنگھ",
+"name:en": "Toba Tek Singh District",
+"name:ur": "ضلع ٹوبہ ٹیک سنگھ"
+}
+},
+{
+"type": "relation",
+"id": 58,
+"center": {
+"lat": 31.1691,
+"lon": 72.2445
+},
+"tags": {
+"boundary": "administrative",
+"admin_level": "6",
+"name": "ضلع جھنگ",
+"name:en": "Jhang District",
+"name:ur": "ضلع جھنگ"
+}
+},
+{
+"type": "relation",
+"id": 59,
+"center": {
+"lat": 32.6721,
+"lon": 74.0412
+},
+"tags": {
+"boundary": "administrative",
+"admin_level": "6",
+"name": "ضلع گجرات",
+"name:en": "Gujrat District",
+"name:ur": "ضلع گجرات"
+}
+},
+{
+"type": "relation",
+"id": 60,
+"center": {
+"lat": 32.4475,
+"lon": 74.572
+},
+"tags": {
+"boundary": "administrative",
+"admin_level": "6",
+"name": "ضلع سیالکوٹ",
+"name:en": "Sialkot District",
+"name:ur": "ضلع سیالکوٹ"
+}
+},
+{
+"type": "relation",
+"id": 61,
+"center": {
+"lat": 31.4305,
+"lon": 73.6615
+},
+"tags": {
+"boundary": "administrative",
+"admin_level": "6",
+"name": "ضلع ننكانہ صاحب",
+"name:en": "Nankana Sahib District",
+"name:ur": "ضلع ننكانہ صاحب"
+}
+},
+{
+"type": "relation",
+"id": 62,
+"center": {
+"lat": 31.2284,
+"lon": 73.1947
+},
+"tags": {
+"boundary": "administrative",
+"admin_level": "6",
+"name": "ضلع فیصل آباد",
+"name:en": "Faisalabad District",
+"name:ur": "ضلع فیصل آباد"
+}
+},
+{
+"type": "relation",
+"id": 63,
+"center": {
+"lat": 30.5478,
+"lon": 72.8865
+},
+"tags": {
+"boundary": "administrative",
+"admin_level": "6",
+"name": "ضلع ساہیوال",
+"name:en": "Sahiwal District",
+"name:ur": "ضلع ساہیوال"
+}
+},
+{
+"type": "relation",
+"id": 64,
+"center": {
+"lat": 30.6959,
+"lon": 73.7179
+},
+"tags": {
+"boundary": "administrative",
+"admin_level": "6",
+"name": "ضلع اوکاڑہ",
+"name:en": "Okara District",
+"name:ur": "ضلع اوکاڑہ"
+}
+},
+{
+"type": "relation",
+"id": 65,
+"center": {
+"lat": 31.0063,
+"lon": 74.1815
+},
+"tags": {
+"boundary": "administrative",
+"admin_level": "6",
+"name": "ضلع قصور",
+"name:en": "Kasur District",
+"name:ur": "ضلع قصور"
+}
+},
+{
+"type": "relation",
+"id": 66,
+"center": {
+"lat": 31.457,
+"lon": 74.3308
+},
+"tags": {
+"boundary": "administrative",
+"admin_level": "6",
+"name": "ضلع لاہور",
+"name:en": "Lahore District",
+"name:ur": "ضلع لاہور"
+}
+},
+{
+"type": "relation",
+"id": 67,
+"center": {
+"lat": 31.7135,
+"lon": 74.072
+},
+"tags": {
+"boundary": "administrative",
+"admin_level": "6",
+"name": "ضلع شیخوپورہ",
+"name:en": "Sheikhupura District",
+"name:ur": "ضلع شیخوپورہ"
+}
+},
+{
+"type": "relation",
+"id": 68,
+"center": {
+"lat": 32.4277,
+"lon": 73.4772
+},
+"tags": {
+"boundary": "administrative",
+"admin_level": "6",
+"name": "ضلع منڈی بہاؤالدین",
+"name:en": "Mandi Bahauddin District",
+"name:ur": "ضلع منڈی بہاؤالدین"
+}
+},
+{
+"type": "relation",
+"id": 69,
+"center": {
+"lat": 25.3445,
+"lon": 68.4621
+},
+"tags": {
+"boundary": "administrative",
+"admin_level": "6",
+"name": "ضلع حیدرآباد",
+"name:en": "Hyderabad District",
+"name:ur": "ضلع حیدرآباد"
+}
+},
+{
+"type": "relation",
+"id": 70,
+"center": {
+"lat": 25.3018,
+"lon": 69.1764
+},
+"tags": {
+"boundary": "administrative",
+"admin_level": "6",
+"name": "ضلع میرپور خاص",
+"name:en": "Mirpur Khas District",
+"name:ur": "ضلع میرپور خاص"
+}
+},
+{
+"type": "relation",
+"id": 71,
+"center": {
+"lat": 25.3409,
+"lon": 69.7263
+},
+"tags": {
+"boundary": "administrative",
+"admin_level": "6",
+"name": "ضلع عمرکوٹ",
+"name:en": "Umerkot District",
+"name:ur": "ضلع عمرکوٹ"
+}
+},
+{
+"type": "relation",
+"id": 72,
+"center": {
+"lat": 27.5496,
+"lon": 69.1779
+},
+"tags": {
+"boundary": "administrative",
+"admin_level": "6",
+"name": "ضلع سکھر",
+"name:en": "Sukkur District",
+"name:ur": "ضلع سکھر"
+}
+},
+{
+"type": "relation",
+"id": 73,
+"center": {
+"lat": 26.8887,
+"lon": 68.124
+},
+"tags": {
+"boundary": "administrative",
+"admin_level": "6",
+"name": "ضلع نوشہرو فیروز",
+"name:en": "Naushahro Feroze District",
+"name:ur": "ضلع نوشہرو فیروز"
+}
+},
+{
+"type": "relation",
+"id": 74,
+"center": {
+"lat": 26.3175,
+"lon": 68.3655
+},
+"tags": {
+"boundary": "administrative",
+"admin_level": "6",
+"name": "ضلع شہید بینظیر آباد",
+"name:en": "Shaheed Benazirabad District",
+"name:ur": "ضلع شہید بینظیر آباد"
+}
+},
+{
+"type": "relation",
+"id": 75,
+"center": {
+"lat": 33.9347,
+"lon": 71.6049
+},
+"tags": {
+"boundary": "administrative",
+"admin_level": "6",
+"name": "ضلع پشاور•",
+"name:en": "Peshawar District",
+"name:ur": "ضلع پشاور•"
+}
+},
+{
+"type": "relation",
+"id": 76,
+"center": {
+"lat": 33.915,
+"lon": 71.9712
+},
+"tags": {
+"boundary": "administrative",
+"admin_level": "6",
+"name": "ضلع نوشہرہ",
+"name:en": "Nowshera District",
+"name:ur": "ضلع نوشہرہ"
+}
+},
+{
+"type": "relation",
+"id": 77,
+"center": {
+"lat": 31.8001,
+"lon": 70.635
+},
+"tags": {
+"boundary": "administrative",
+"admin_level": "6",
+"name": "ضلع ڈیره اسماعیل خان",
+"name:en": "Dera Ismail Khan District",
+"name:ur": "ضلع ڈیره اسماعیل خان"
+}
+},
+{
+"type": "relation",
+"id": 78,
+"center": {
+"lat": 34.1,
+"lon": 73.2446
+},
+"tags": {
+"boundary": "administrative",
+"admin_level": "6",
+"name": "ضلع ایبٹ آباد",
+"name:en": "Abbottabad District",
+"name:ur": "ضلع ایبٹ آباد"
+}
+},
+{
+"type": "relation",
+"id": 79,
+"center": {
+"lat": 30.1451,
+"lon": 66.7575
+},
+"tags": {
+"boundary": "administrative",
+"admin_level": "6",
+"name": "ضلع کوئٹہ",
+"name:en": "Quetta District",
+"name:ur": "ضلع کوئٹہ"
+}
+},
+{
+"type": "relation",
+"id": 80,
+"center": {
+"lat": 31.0511,
+"lon": 68.4001
+},
+"tags": {
+"boundary": "administrative",
+"admin_level": "6",
+"name": "ضلع قلعہ سیف اللہ",
+"name:en": "Qilla Saifullah District",
+"name:ur": "ضلع قلعہ سیف اللہ"
+}
+},
+{
+"type": "relation",
+"id": 81,
+"center": {
+"lat": 29.4693,
+"lon": 67.9739
+},
+"tags": {
+"boundary": "administrative",
+"admin_level": "6",
+"name": "ضلع سبی",
+"name:en": "Sibi District",
+"name:ur": "ضلع سبی"
+}
+}
+]
+}

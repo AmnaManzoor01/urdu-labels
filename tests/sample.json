@@ -1,0 +1,10 @@
+{"version":0.6,"elements":[
+{"type":"node","id":1,"lat":31.5656,"lon":74.3142,"tags":{"name":"لاہور","name:en":"Lahore","name:ur":"لاہور","place":"city"}},
+{"type":"node","id":2,"lat":32.1617,"lon":74.1883,"tags":{"name":"Gujranwala","name:ur":"گوجرانوالہ","place":"city"}},
+{"type":"node","id":3,"lat":31.7131,"lon":73.9783,"tags":{"name":"Sheikhupura","name:ur":"شیخوپورہ","place":"city"}},
+{"type":"node","id":4,"lat":31.1187,"lon":74.4507,"tags":{"name":"Kasur","name:ur":"قصور","place":"city"}},
+{"type":"node","id":5,"lat":31.8020,"lon":74.2570,"tags":{"name":"Muridke","place":"town"}},
+{"type":"node","id":6,"lat":31.9670,"lon":74.2230,"tags":{"name":"Kamoke","name:ur":"کامونکی","place":"town"}},
+{"type":"node","id":7,"lat":32.1000,"lon":74.8730,"tags":{"name":"Narowal","name:ur":"نارووال","place":"town"}},
+{"type":"node","id":8,"lat":31.2500,"lon":74.2000,"tags":{"place":"town"}}
+]}
